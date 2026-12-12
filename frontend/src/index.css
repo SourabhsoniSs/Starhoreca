@@ -1,0 +1,306 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  /* Brand & Legacy Aliases */
+  --color-brand: #0B1F3A;
+  --color-brand-hover: #132E53;
+  --color-brand-deep: #071529;
+  --color-gold: #C59B38;
+  --color-gold-hover: #B08729;
+  --color-gold-soft: #FFE08E;
+  --color-surface-soft: #F4F3F8;
+  --color-surface-border: #C4C6D0;
+  --color-sustain: #8CC63F;
+  --color-sustain-dark: #1A2E05;
+  --color-ink: #1A1B20;
+  --color-muted: #44474F;
+  --color-border: #C4C6D0;
+
+  /* Material Design 3 Color System (Seed: #0B1F3A Primary, #C59B38 Tertiary) */
+  --color-m3-primary: #0B1F3A;
+  --color-m3-on-primary: #FFFFFF;
+  --color-m3-primary-container: #D6E3FF;
+  --color-m3-on-primary-container: #001B3E;
+
+  --color-m3-secondary: #535F70;
+  --color-m3-on-secondary: #FFFFFF;
+  --color-m3-secondary-container: #D7E3F7;
+  --color-m3-on-secondary-container: #101C2B;
+
+  --color-m3-tertiary: #8B6712;
+  --color-m3-on-tertiary: #FFFFFF;
+  --color-m3-tertiary-container: #FFE08E;
+  --color-m3-on-tertiary-container: #261900;
+
+  --color-m3-surface: #FAF9FD;
+  --color-m3-surface-dim: #DAD9E0;
+  --color-m3-surface-bright: #FAF9FD;
+  --color-m3-surface-lowest: #FFFFFF;
+  --color-m3-surface-low: #F4F3F8;
+  --color-m3-surface-container: #EEEDF4;
+  --color-m3-surface-high: #E8E7EE;
+  --color-m3-surface-highest: #E2E1E9;
+
+  --color-m3-on-surface: #1A1B20;
+  --color-m3-on-surface-variant: #44474F;
+  --color-m3-outline: #74777F;
+  --color-m3-outline-variant: #C4C6D0;
+
+  --color-m3-error: #BA1A1A;
+  --color-m3-on-error: #FFFFFF;
+  --color-m3-error-container: #FFDAD6;
+  --color-m3-on-error-container: #410002;
+
+  --color-m3-success: #1B6D2F;
+  --color-m3-on-success: #FFFFFF;
+  --color-m3-success-container: #C8F3C8;
+  --color-m3-on-success-container: #002206;
+
+  --color-m3-warning: #7D5700;
+  --color-m3-warning-container: #FFDEAD;
+  --color-m3-on-warning-container: #281800;
+}
+
+:root {
+  --md-sys-color-primary: #0B1F3A;
+  --md-sys-color-on-primary: #FFFFFF;
+  --md-sys-color-primary-container: #D6E3FF;
+  --md-sys-color-on-primary-container: #001B3E;
+
+  --md-sys-color-secondary: #535F70;
+  --md-sys-color-on-secondary: #FFFFFF;
+  --md-sys-color-secondary-container: #D7E3F7;
+  --md-sys-color-on-secondary-container: #101C2B;
+
+  --md-sys-color-tertiary: #8B6712;
+  --md-sys-color-on-tertiary: #FFFFFF;
+  --md-sys-color-tertiary-container: #FFE08E;
+  --md-sys-color-on-tertiary-container: #261900;
+
+  --md-sys-color-surface: #FAF9FD;
+  --md-sys-color-surface-dim: #DAD9E0;
+  --md-sys-color-surface-bright: #FAF9FD;
+  --md-sys-color-surface-container-lowest: #FFFFFF;
+  --md-sys-color-surface-container-low: #F4F3F8;
+  --md-sys-color-surface-container: #EEEDF4;
+  --md-sys-color-surface-container-high: #E8E7EE;
+  --md-sys-color-surface-container-highest: #E2E1E9;
+
+  --md-sys-color-on-surface: #1A1B20;
+  --md-sys-color-on-surface-variant: #44474F;
+  --md-sys-color-outline: #74777F;
+  --md-sys-color-outline-variant: #C4C6D0;
+
+  --md-sys-color-error: #BA1A1A;
+  --md-sys-color-on-error: #FFFFFF;
+  --md-sys-color-error-container: #FFDAD6;
+  --md-sys-color-on-error-container: #410002;
+
+  --md-sys-color-success: #1B6D2F;
+  --md-sys-color-success-container: #C8F3C8;
+  --md-sys-color-on-success-container: #002206;
+
+  --md-sys-color-warning: #7D5700;
+  --md-sys-color-warning-container: #FFDEAD;
+  --md-sys-color-on-warning-container: #281800;
+
+  --md-sys-motion-easing-emphasized: cubic-bezier(0.2, 0, 0, 1);
+  --md-sys-motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  --md-sys-motion-duration-short: 150ms;
+  --md-sys-motion-duration-medium: 250ms;
+  --md-sys-motion-duration-long: 400ms;
+
+  /* Compatibility mappings */
+  --color-brand: #0B1F3A;
+  --color-brand-hover: #132E53;
+  --color-brand-deep: #071529;
+  --color-gold: #C59B38;
+  --color-gold-hover: #B08729;
+  --color-gold-soft: #FFE08E;
+  --color-surface-soft: #F4F3F8;
+  --color-surface-border: #C4C6D0;
+  --color-sustain: #8CC63F;
+  --color-sustain-dark: #1A2E05;
+  --color-ink: #1A1B20;
+  --color-muted: #44474F;
+  --color-border: #C4C6D0;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+    color: var(--md-sys-color-on-surface);
+    background-color: var(--md-sys-color-surface);
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--md-sys-color-on-surface);
+    background-color: var(--md-sys-color-surface);
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--md-sys-color-primary);
+    outline-offset: 2px;
+  }
+}
+
+/* M3 Elevation Levels (subtle ambient + key shadows paired with tonal surfaces) */
+.m3-elevation-0 {
+  box-shadow: none;
+}
+
+.m3-elevation-1 {
+  box-shadow:
+    0 1px 3px rgba(11, 31, 58, 0.07),
+    0 1px 2px -1px rgba(11, 31, 58, 0.05);
+}
+
+.m3-elevation-2 {
+  box-shadow:
+    0 3px 10px -2px rgba(11, 31, 58, 0.09),
+    0 1px 4px rgba(11, 31, 58, 0.05);
+}
+
+.m3-elevation-3 {
+  box-shadow:
+    0 4px 8px 3px rgba(11, 31, 58, 0.09),
+    0 1px 3px rgba(11, 31, 58, 0.16);
+}
+
+.m3-elevation-4 {
+  box-shadow:
+    0 6px 12px 4px rgba(11, 31, 58, 0.11),
+    0 2px 4px rgba(11, 31, 58, 0.18);
+}
+
+/* M3 Tactile State Layer (Hover 8%, Focus 10%, Pressed 12% of currentColor) */
+.m3-state-layer {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.m3-state-layer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: currentColor;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--md-sys-motion-duration-short) var(--md-sys-motion-easing-standard);
+}
+
+.m3-state-layer:hover:not(:disabled)::after {
+  opacity: 0.08;
+}
+
+.m3-state-layer:focus-visible:not(:disabled)::after {
+  opacity: 0.1;
+}
+
+.m3-state-layer:active:not(:disabled)::after {
+  opacity: 0.12;
+}
+
+/* M3 Emphasized Motion & Shapes */
+.m3-ease {
+  transition-timing-function: var(--md-sys-motion-easing-emphasized);
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Admin panel: hide every scrollbar (page and inner panels); scrolling still works */
+html:has(.admin-theme),
+.admin-theme,
+.admin-theme * {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+html:has(.admin-theme)::-webkit-scrollbar,
+.admin-theme::-webkit-scrollbar,
+.admin-theme *::-webkit-scrollbar {
+  display: none;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.price-tabular {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+/* Starhoreca Logo-Derived Admin M3 Theme (Deep Navy #0B1F3A + Burnished Metallic Gold #C89B34 + Champagne Sand) */
+.admin-theme {
+  --color-m3-primary: #0B1F3A;
+  --color-m3-on-primary: #FFFFFF;
+  --color-m3-primary-container: #DCE5F2;
+  --color-m3-on-primary-container: #071933;
+
+  --color-m3-secondary: #6A572A;
+  --color-m3-on-secondary: #FFFFFF;
+  --color-m3-secondary-container: #EDE3CA;
+  --color-m3-on-secondary-container: #382B09;
+
+  --color-m3-tertiary: #9E7116;
+  --color-m3-on-tertiary: #FFFFFF;
+  --color-m3-tertiary-container: #C89B34;
+  --color-m3-on-tertiary-container: #071529;
+
+  --color-m3-surface: #F8F8F5;
+  --color-m3-surface-dim: #DCD9D0;
+  --color-m3-surface-bright: #F8F8F5;
+  --color-m3-surface-lowest: #FFFFFF;
+  --color-m3-surface-low: #F1EFE9;
+  --color-m3-surface-container: #E9E6DD;
+  --color-m3-surface-high: #E0DDD2;
+  --color-m3-surface-highest: #D7D3C6;
+
+  --color-m3-on-surface: #18191D;
+  --color-m3-on-surface-variant: #4B4A44;
+  --color-m3-outline: #79766C;
+  --color-m3-outline-variant: #D3CFC4;
+
+  --md-sys-color-primary: #0B1F3A;
+  --md-sys-color-primary-container: #DCE5F2;
+  --md-sys-color-secondary-container: #EDE3CA;
+  --md-sys-color-tertiary: #9E7116;
+  --md-sys-color-tertiary-container: #C89B34;
+  --md-sys-color-surface: #F8F8F5;
+  --md-sys-color-surface-container-low: #F1EFE9;
+  --md-sys-color-surface-container: #E9E6DD;
+  --md-sys-color-surface-container-high: #E0DDD2;
+  --md-sys-color-on-surface-variant: #4B4A44;
+  --md-sys-color-outline-variant: #D3CFC4;
+}
+
+/* admin panel switch: quick, light fade-in of the new page */
+@keyframes panel-fade {
+  from { opacity: 0; transform: translateY(4px); }
+}
+.panel-fade { animation: panel-fade 200ms ease-out; }
+@media (prefers-reduced-motion: reduce) {
+  .panel-fade { animation: none; }
+}
