@@ -6,12 +6,12 @@
   "type": "module",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "nodemon",
-    "build": "tsc",
-    "start": "node dist/server.js",
+    "dev": "node init && nodemon",
+    "build": "node init && tsc",
+    "start": "node init && node dist/server.js",
     "typecheck": "tsc --noEmit",
     "seed": "tsx scripts/seed.ts",
-    "dev:tsx": "tsx watch src/server.ts",
+    "dev:tsx": "node init && tsx watch src/server.ts",
     "test": "node --import tsx --test \"test/*.test.ts\""
   },
   "dependencies": {
